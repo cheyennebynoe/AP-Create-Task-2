@@ -1,0 +1,501 @@
+User_ID,Age,Gender,Daily Screen Time(hrs),Sleep Quality(1-10),StressLevel,Days Without Social Media,Exercise Frequency(week),Social Media Platform,Happiness Index(1-10)
+U437,16,Female,1,2,2,0,0,Facebook,4
+U326,16,Female,1,2,3,0,0,Facebook,4
+U275,16,Female,1.5,3,3,0,0,Facebook,4
+U406,16,Female,1.5,3,3,0,0,Facebook,4
+U089,16,Female,1.7,3,3,0,0,Facebook,4
+U473,16,Female,1.7,3,3,0,0,Facebook,4
+U185,16,Female,1.8,3,3,0,0,Facebook,4
+U476,16,Female,2,3,3,0,0,Facebook,5
+U242,16,Female,2,3,3,0,0,Facebook,5
+U057,16,Female,2.1,3,3,0,0,Facebook,5
+U203,16,Female,2.1,3,3,0,0,Facebook,5
+U039,16,Female,2.1,4,4,0,0,Facebook,5
+U047,16,Female,2.2,4,4,0,0,Facebook,5
+U239,16,Female,2.2,4,4,0,0,Facebook,5
+U410,16,Female,2.3,4,4,0,0,Facebook,5
+U418,16,Female,2.4,4,4,0,0,Facebook,5
+U256,16,Female,2.4,4,4,0,0,Facebook,5
+U103,17,Female,2.5,4,4,0,0,Facebook,5
+U450,17,Female,2.5,4,4,0,0,Facebook,5
+U098,17,Female,2.5,4,4,0,0,Facebook,5
+U207,17,Female,2.5,4,4,0,0,Facebook,5
+U421,17,Female,2.5,4,4,0,0,Facebook,5
+U215,17,Female,2.5,4,4,0,0,Facebook,5
+U065,17,Female,2.6,4,4,0,0,Facebook,6
+U361,17,Female,2.6,4,4,0,0,Facebook,6
+U180,17,Female,2.6,4,4,0,0,Facebook,6
+U005,17,Female,2.6,4,4,0,0,Facebook,6
+U289,17,Female,2.7,4,4,0,0,Facebook,6
+U123,17,Female,2.7,4,4,0,0,Facebook,6
+U260,17,Female,2.7,4,4,0,0,Facebook,6
+U259,17,Female,2.7,4,4,0,0,Facebook,6
+U111,17,Female,2.7,4,4,0,0,Facebook,6
+U282,17,Female,2.7,4,4,0,0,Facebook,6
+U152,17,Female,2.8,4,4,0,0,Facebook,6
+U333,18,Female,2.8,4,4,0,0,Facebook,6
+U236,18,Female,2.9,4,4,0,0,Facebook,6
+U382,18,Female,2.9,4,4,0,0,Facebook,6
+U377,18,Female,3,4,4,0,0,Facebook,6
+U257,18,Female,3,4,4,0,0,Facebook,6
+U084,18,Female,3,4,4,0,0,Facebook,6
+U304,18,Female,3.1,4,4,0,0,Facebook,6
+U135,18,Female,3.1,4,4,0,0,Facebook,6
+U037,18,Female,3.1,4,4,0,0,Facebook,6
+U447,18,Female,3.1,4,5,0,1,Facebook,6
+U298,18,Female,3.2,4,5,0,1,Facebook,6
+U097,18,Female,3.2,4,5,0,1,Facebook,6
+U007,18,Female,3.2,4,5,0,1,Facebook,6
+U417,18,Female,3.2,4,5,0,1,Facebook,6
+U405,18,Female,3.2,4,5,1,1,Facebook,6
+U378,18,Female,3.3,4,5,1,1,Facebook,6
+U060,19,Female,3.3,4,5,1,1,Facebook,6
+U166,19,Female,3.3,4,5,1,1,Facebook,6
+U482,19,Female,3.3,4,5,1,1,Facebook,6
+U266,19,Female,3.3,4,5,1,1,Facebook,6
+U231,19,Female,3.3,4,5,1,1,Facebook,6
+U480,19,Female,3.3,4,5,1,1,Facebook,6
+U338,19,Female,3.4,4,5,1,1,Facebook,6
+U264,19,Female,3.4,4,5,1,1,Facebook,6
+U441,19,Female,3.4,4,5,1,1,Facebook,6
+U077,19,Female,3.4,4,5,1,1,Facebook,6
+U389,19,Female,3.4,4,5,1,1,Facebook,6
+U213,20,Female,3.5,4,5,1,1,Facebook,6
+U471,20,Female,3.5,5,5,1,1,Facebook,7
+U493,20,Female,3.5,5,5,1,1,Facebook,7
+U154,20,Female,3.5,5,5,1,1,Facebook,7
+U212,20,Female,3.5,5,5,1,1,Facebook,7
+U297,20,Female,3.6,5,5,1,1,Facebook,7
+U309,20,Female,3.6,5,5,1,1,Facebook,7
+U393,20,Female,3.6,5,5,1,1,Facebook,7
+U161,20,Female,3.6,5,5,1,1,Facebook,7
+U250,20,Female,3.6,5,5,1,1,Facebook,7
+U280,20,Female,3.6,5,5,1,1,Facebook,7
+U012,20,Female,3.6,5,5,1,1,Facebook,7
+U200,20,Female,3.6,5,5,1,1,Facebook,7
+U171,20,Female,3.6,5,5,1,1,Facebook,7
+U313,21,Female,3.6,5,5,1,1,Facebook,7
+U086,21,Female,3.7,5,5,1,1,Facebook,7
+U014,21,Female,3.7,5,5,1,1,Facebook,7
+U414,21,Female,3.7,5,5,1,1,Facebook,7
+U500,21,Female,3.8,5,5,1,1,Facebook,7
+U130,21,Female,3.8,5,5,1,1,Facebook,7
+U131,21,Female,3.8,5,5,1,1,Instagram,7
+U296,21,Female,3.8,5,5,1,1,Instagram,7
+U042,21,Female,3.8,5,5,1,1,Instagram,7
+U073,21,Female,3.8,5,5,1,1,Instagram,7
+U286,21,Female,3.8,5,5,1,1,Instagram,7
+U241,22,Female,3.8,5,5,1,1,Instagram,7
+U027,22,Female,3.8,5,5,1,1,Instagram,7
+U307,22,Female,3.9,5,5,1,1,Instagram,7
+U138,22,Female,3.9,5,5,1,1,Instagram,7
+U120,22,Female,3.9,5,5,1,1,Instagram,7
+U147,22,Female,3.9,5,5,1,1,Instagram,7
+U318,22,Female,3.9,5,5,1,1,Instagram,7
+U344,22,Female,3.9,5,5,1,1,Instagram,7
+U102,22,Female,3.9,5,5,1,1,Instagram,7
+U443,22,Female,3.9,5,5,1,1,Instagram,7
+U208,22,Female,4,5,5,1,1,Instagram,7
+U355,22,Female,4,5,5,1,1,Instagram,7
+U396,22,Female,4,5,5,1,1,Instagram,7
+U271,23,Female,4,5,5,1,1,Instagram,7
+U196,23,Female,4,5,5,1,1,Instagram,7
+U464,23,Female,4,5,5,1,1,Instagram,7
+U360,23,Female,4,5,5,1,1,Instagram,7
+U254,23,Female,4.1,5,5,1,1,Instagram,7
+U226,23,Female,4.1,5,5,1,1,Instagram,7
+U006,23,Female,4.1,5,5,1,1,Instagram,7
+U157,23,Female,4.1,5,5,2,1,Instagram,7
+U151,23,Female,4.1,5,5,2,1,Instagram,7
+U390,23,Female,4.1,5,5,2,1,Instagram,7
+U472,23,Female,4.1,5,5,2,1,Instagram,7
+U433,23,Female,4.2,5,5,2,1,Instagram,7
+U179,23,Female,4.2,5,5,2,1,Instagram,7
+U127,23,Female,4.2,5,5,2,1,Instagram,7
+U269,23,Female,4.2,5,5,2,1,Instagram,7
+U071,23,Female,4.2,5,5,2,1,Instagram,7
+U046,23,Female,4.2,5,5,2,1,Instagram,7
+U496,23,Female,4.2,5,5,2,1,Instagram,7
+U274,24,Female,4.2,5,5,2,1,Instagram,7
+U303,24,Female,4.2,5,5,2,1,Instagram,7
+U031,24,Female,4.2,5,6,2,1,Instagram,7
+U401,24,Female,4.2,5,6,2,1,Instagram,7
+U105,24,Female,4.3,5,6,2,1,Instagram,7
+U041,24,Female,4.3,5,6,2,1,Instagram,7
+U339,24,Female,4.3,5,6,2,1,Instagram,7
+U459,24,Female,4.3,5,6,2,1,Instagram,7
+U205,24,Female,4.3,5,6,2,1,Instagram,7
+U158,24,Female,4.3,5,6,2,1,Instagram,7
+U198,24,Female,4.3,5,6,2,1,Instagram,7
+U225,24,Female,4.3,5,6,2,1,Instagram,7
+U351,24,Female,4.3,5,6,2,1,Instagram,7
+U008,24,Female,4.3,5,6,2,1,Instagram,7
+U017,25,Female,4.3,5,6,2,1,Instagram,7
+U159,25,Female,4.3,5,6,2,1,Instagram,7
+U291,25,Female,4.4,5,6,2,1,Instagram,7
+U059,25,Female,4.4,5,6,2,2,Instagram,7
+U423,25,Female,4.4,5,6,2,2,Instagram,7
+U498,25,Female,4.4,5,6,2,2,Instagram,7
+U024,25,Female,4.4,5,6,2,2,Instagram,7
+U363,25,Female,4.4,5,6,2,2,Instagram,8
+U308,25,Female,4.4,5,6,2,2,Instagram,8
+U099,26,Female,4.4,5,6,2,2,Instagram,8
+U160,26,Female,4.4,5,6,2,2,Instagram,8
+U491,26,Female,4.5,5,6,2,2,Instagram,8
+U273,26,Female,4.5,5,6,2,2,Instagram,8
+U451,26,Female,4.5,5,6,2,2,Instagram,8
+U387,26,Female,4.5,5,6,2,2,Instagram,8
+U354,26,Female,4.5,5,6,2,2,Instagram,8
+U129,26,Female,4.5,5,6,2,2,Instagram,8
+U112,26,Female,4.5,5,6,2,2,Instagram,8
+U370,26,Female,4.5,5,6,2,2,Instagram,8
+U489,26,Female,4.5,5,6,2,2,Instagram,8
+U348,26,Female,4.6,5,6,2,2,Instagram,8
+U448,27,Female,4.6,5,6,2,2,Instagram,8
+U413,27,Female,4.6,5,6,2,2,Instagram,8
+U249,27,Female,4.6,5,6,2,2,Instagram,8
+U263,27,Female,4.6,6,6,2,2,LinkedIn,8
+U449,27,Female,4.6,6,6,2,2,LinkedIn,8
+U345,27,Female,4.6,6,6,2,2,LinkedIn,8
+U045,27,Female,4.6,6,6,2,2,LinkedIn,8
+U369,27,Female,4.7,6,6,2,2,LinkedIn,8
+U327,27,Female,4.7,6,6,2,2,LinkedIn,8
+U091,27,Female,4.7,6,6,2,2,LinkedIn,8
+U456,27,Female,4.7,6,6,2,2,LinkedIn,8
+U469,27,Female,4.7,6,6,2,2,LinkedIn,8
+U440,27,Female,4.8,6,6,2,2,LinkedIn,8
+U222,27,Female,4.8,6,6,2,2,LinkedIn,8
+U113,27,Female,4.8,6,6,2,2,LinkedIn,8
+U332,27,Female,4.8,6,6,2,2,LinkedIn,8
+U029,27,Female,4.8,6,6,2,2,LinkedIn,8
+U064,27,Female,4.8,6,6,2,2,LinkedIn,8
+U246,27,Female,4.8,6,6,2,2,LinkedIn,8
+U210,28,Female,4.8,6,6,2,2,LinkedIn,8
+U204,28,Female,4.8,6,6,2,2,LinkedIn,8
+U019,28,Female,4.8,6,6,2,2,LinkedIn,8
+U383,28,Female,4.9,6,6,2,2,LinkedIn,8
+U341,28,Female,4.9,6,6,2,2,LinkedIn,8
+U069,28,Female,4.9,6,6,2,2,LinkedIn,8
+U081,28,Female,4.9,6,6,2,2,LinkedIn,8
+U074,28,Female,4.9,6,6,2,2,LinkedIn,8
+U141,28,Female,5,6,6,2,2,LinkedIn,8
+U243,28,Female,5,6,6,2,2,LinkedIn,8
+U352,28,Female,5,6,6,2,2,LinkedIn,8
+U431,29,Female,5,6,6,2,2,LinkedIn,8
+U211,29,Female,5,6,6,2,2,LinkedIn,8
+U025,29,Female,5,6,6,2,2,LinkedIn,8
+U430,29,Female,5,6,6,2,2,LinkedIn,8
+U168,29,Female,5,6,6,2,2,LinkedIn,8
+U121,29,Female,5,6,6,2,2,LinkedIn,8
+U468,29,Female,5,6,6,2,2,LinkedIn,8
+U055,29,Female,5,6,6,2,2,LinkedIn,8
+U315,29,Female,5,6,6,2,2,LinkedIn,8
+U306,29,Female,5,6,6,2,2,LinkedIn,8
+U409,29,Female,5,6,6,3,2,LinkedIn,8
+U220,29,Female,5,6,6,3,2,LinkedIn,8
+U288,30,Female,5,6,6,3,2,LinkedIn,8
+U337,30,Female,5,6,6,3,2,LinkedIn,8
+U176,30,Female,5.1,6,6,3,2,LinkedIn,8
+U018,30,Female,5.1,6,6,3,2,LinkedIn,8
+U454,30,Female,5.1,6,6,3,2,LinkedIn,8
+U092,30,Female,5.1,6,6,3,2,LinkedIn,8
+U194,30,Female,5.1,6,6,3,2,LinkedIn,8
+U209,30,Female,5.1,6,6,3,2,LinkedIn,8
+U062,30,Female,5.1,6,6,3,2,LinkedIn,8
+U381,30,Female,5.1,6,6,3,2,LinkedIn,8
+U342,30,Female,5.1,6,6,3,2,LinkedIn,8
+U470,31,Female,5.2,6,6,3,2,LinkedIn,8
+U218,31,Female,5.2,6,6,3,2,LinkedIn,8
+U036,31,Female,5.2,6,6,3,2,LinkedIn,8
+U483,31,Female,5.2,6,6,3,2,LinkedIn,8
+U026,31,Female,5.2,6,6,3,2,LinkedIn,8
+U137,31,Female,5.2,6,6,3,2,LinkedIn,8
+U375,31,Female,5.2,6,6,3,2,LinkedIn,8
+U080,31,Female,5.2,6,6,3,2,LinkedIn,8
+U321,31,Female,5.2,6,6,3,2,LinkedIn,8
+U142,31,Female,5.2,6,6,3,2,LinkedIn,8
+U415,31,Female,5.2,6,6,3,2,LinkedIn,8
+U284,31,Female,5.3,6,6,3,2,LinkedIn,8
+U244,31,Female,5.3,6,6,3,2,LinkedIn,8
+U032,31,Female,5.3,6,6,3,2,LinkedIn,8
+U461,31,Female,5.3,6,6,3,2,LinkedIn,8
+U104,31,Female,5.3,6,6,3,2,LinkedIn,8
+U350,31,Female,5.3,6,6,3,2,LinkedIn,8
+U353,31,Female,5.3,6,6,3,2,LinkedIn,8
+U453,31,Female,5.3,6,6,3,2,LinkedIn,8
+U356,32,Female,5.3,6,6,3,2,LinkedIn,8
+U189,32,Female,5.3,6,6,3,2,LinkedIn,8
+U426,32,Female,5.3,6,6,3,2,LinkedIn,8
+U328,32,Female,5.4,6,6,3,2,LinkedIn,8
+U394,32,Female,5.4,6,7,3,2,LinkedIn,8
+U455,32,Male,5.4,6,7,3,2,LinkedIn,8
+U287,32,Male,5.4,6,7,3,2,LinkedIn,8
+U404,32,Male,5.4,6,7,3,2,LinkedIn,8
+U233,32,Male,5.4,6,7,3,2,LinkedIn,8
+U446,32,Male,5.4,6,7,3,2,LinkedIn,8
+U119,32,Male,5.4,6,7,3,2,LinkedIn,8
+U322,32,Male,5.5,6,7,3,2,LinkedIn,8
+U181,33,Male,5.5,6,7,3,2,LinkedIn,8
+U175,33,Male,5.5,6,7,3,2,LinkedIn,8
+U118,33,Male,5.5,6,7,3,2,LinkedIn,8
+U302,33,Male,5.5,6,7,3,2,LinkedIn,8
+U427,33,Male,5.5,6,7,3,2,LinkedIn,8
+U186,33,Male,5.5,6,7,3,2,LinkedIn,8
+U114,33,Male,5.5,6,7,3,2,TikTok,8
+U109,33,Male,5.5,6,7,3,2,TikTok,8
+U133,33,Male,5.5,6,7,3,2,TikTok,9
+U082,33,Male,5.6,6,7,3,2,TikTok,9
+U034,34,Male,5.6,6,7,3,2,TikTok,9
+U010,34,Male,5.6,6,7,3,2,TikTok,9
+U247,34,Male,5.6,6,7,3,2,TikTok,9
+U362,34,Male,5.6,6,7,3,2,TikTok,9
+U164,34,Male,5.6,6,7,3,2,TikTok,9
+U486,34,Male,5.6,6,7,3,2,TikTok,9
+U182,34,Male,5.6,6,7,3,2,TikTok,9
+U299,34,Male,5.6,6,7,3,2,TikTok,9
+U054,34,Male,5.6,6,7,3,2,TikTok,9
+U346,34,Male,5.6,6,7,3,2,TikTok,9
+U479,34,Male,5.6,6,7,3,2,TikTok,9
+U432,34,Male,5.6,6,7,3,2,TikTok,9
+U252,34,Male,5.7,6,7,3,2,TikTok,9
+U110,34,Male,5.7,6,7,3,2,TikTok,9
+U167,34,Male,5.7,6,7,3,2,TikTok,9
+U020,34,Male,5.7,6,7,3,2,TikTok,9
+U078,35,Male,5.7,6,7,3,2,TikTok,9
+U173,35,Male,5.7,6,7,3,2,TikTok,9
+U238,35,Male,5.7,6,7,3,2,TikTok,9
+U072,35,Male,5.7,6,7,3,2,TikTok,9
+U030,35,Male,5.7,6,7,3,3,TikTok,9
+U359,35,Male,5.7,6,7,3,3,TikTok,9
+U003,35,Male,5.8,6,7,3,3,TikTok,9
+U460,35,Male,5.8,6,7,3,3,TikTok,9
+U248,35,Male,5.8,6,7,3,3,TikTok,9
+U429,35,Male,5.8,6,7,3,3,TikTok,9
+U305,35,Male,5.8,6,7,3,3,TikTok,9
+U240,35,Male,5.8,6,7,3,3,TikTok,9
+U216,36,Male,5.8,6,7,3,3,TikTok,9
+U095,36,Male,5.8,7,7,3,3,TikTok,9
+U153,36,Male,5.9,7,7,3,3,TikTok,9
+U087,36,Male,5.9,7,7,3,3,TikTok,9
+U011,36,Male,5.9,7,7,3,3,TikTok,9
+U124,36,Male,5.9,7,7,3,3,TikTok,9
+U494,36,Male,5.9,7,7,3,3,TikTok,9
+U128,36,Male,5.9,7,7,3,3,TikTok,9
+U191,36,Male,5.9,7,7,3,3,TikTok,9
+U001,36,Male,5.9,7,7,3,3,TikTok,9
+U428,36,Male,5.9,7,7,4,3,TikTok,9
+U052,36,Male,5.9,7,7,4,3,TikTok,9
+U290,37,Male,6,7,7,4,3,TikTok,9
+U285,37,Male,6,7,7,4,3,TikTok,9
+U347,37,Male,6,7,7,4,3,TikTok,9
+U224,37,Male,6,7,7,4,3,TikTok,9
+U053,37,Male,6,7,7,4,3,TikTok,9
+U316,37,Male,6,7,7,4,3,TikTok,9
+U094,37,Male,6,7,7,4,3,TikTok,9
+U050,37,Male,6,7,7,4,3,TikTok,9
+U485,37,Male,6,7,7,4,3,TikTok,9
+U416,37,Male,6,7,7,4,3,TikTok,9
+U251,37,Male,6.1,7,7,4,3,TikTok,9
+U329,37,Male,6.1,7,7,4,3,TikTok,9
+U411,37,Male,6.1,7,7,4,3,TikTok,9
+U399,37,Male,6.1,7,7,4,3,TikTok,9
+U096,37,Male,6.1,7,7,4,3,TikTok,9
+U056,38,Male,6.1,7,7,4,3,TikTok,9
+U438,38,Male,6.1,7,7,4,3,TikTok,9
+U079,38,Male,6.1,7,7,4,3,TikTok,9
+U085,38,Male,6.1,7,7,4,3,TikTok,9
+U193,38,Male,6.1,7,7,4,3,TikTok,9
+U466,38,Male,6.1,7,7,4,3,TikTok,9
+U076,38,Male,6.2,7,7,4,3,TikTok,9
+U058,38,Male,6.2,7,7,4,3,TikTok,9
+U484,38,Male,6.2,7,7,4,3,TikTok,9
+U276,38,Male,6.2,7,7,4,3,TikTok,9
+U117,38,Male,6.2,7,7,4,3,TikTok,9
+U314,38,Male,6.2,7,7,4,3,TikTok,9
+U407,38,Male,6.2,7,7,4,3,TikTok,9
+U467,38,Male,6.2,7,7,4,3,TikTok,9
+U402,38,Male,6.2,7,7,4,3,TikTok,9
+U374,38,Male,6.2,7,7,4,3,TikTok,9
+U268,38,Male,6.2,7,7,4,3,TikTok,9
+U462,38,Male,6.2,7,7,4,3,TikTok,9
+U312,39,Male,6.2,7,7,4,3,TikTok,9
+U063,39,Male,6.2,7,7,4,3,TikTok,9
+U067,39,Male,6.2,7,7,4,3,TikTok,9
+U148,39,Male,6.2,7,7,4,3,TikTok,9
+U009,39,Male,6.2,7,7,4,3,TikTok,9
+U115,39,Male,6.2,7,7,4,3,TikTok,9
+U192,39,Male,6.2,7,7,4,3,TikTok,9
+U445,39,Male,6.3,7,7,4,3,TikTok,9
+U311,39,Male,6.3,7,7,4,3,TikTok,9
+U490,39,Male,6.3,7,7,4,3,TikTok,9
+U174,39,Male,6.3,7,7,4,3,TikTok,9
+U278,39,Male,6.3,7,7,4,3,TikTok,9
+U372,39,Male,6.3,7,7,4,3,TikTok,9
+U199,39,Male,6.3,7,7,4,3,TikTok,9
+U425,39,Male,6.3,7,7,4,3,TikTok,9
+U294,39,Male,6.3,7,7,4,3,TikTok,9
+U481,39,Male,6.3,7,7,4,3,TikTok,9
+U016,39,Male,6.3,7,7,4,3,TikTok,9
+U172,39,Male,6.4,7,7,4,3,X (Twitter),9
+U178,39,Male,6.4,7,7,4,3,X (Twitter),10
+U002,40,Male,6.4,7,7,4,3,X (Twitter),10
+U156,40,Male,6.4,7,7,4,3,X (Twitter),10
+U281,40,Male,6.4,7,7,4,3,X (Twitter),10
+U201,40,Male,6.4,7,7,4,3,X (Twitter),10
+U395,40,Male,6.4,7,7,4,3,X (Twitter),10
+U317,40,Male,6.4,7,7,4,3,X (Twitter),10
+U139,40,Male,6.4,7,7,4,3,X (Twitter),10
+U334,40,Male,6.4,7,7,4,3,X (Twitter),10
+U221,40,Male,6.4,7,7,4,3,X (Twitter),10
+U149,40,Male,6.5,7,7,4,3,X (Twitter),10
+U163,40,Male,6.5,7,7,4,3,X (Twitter),10
+U323,40,Male,6.5,7,7,4,3,X (Twitter),10
+U265,40,Male,6.5,7,7,4,3,X (Twitter),10
+U258,40,Male,6.5,7,7,4,3,X (Twitter),10
+U188,40,Male,6.5,7,7,4,3,X (Twitter),10
+U214,40,Male,6.5,7,7,4,3,X (Twitter),10
+U125,40,Male,6.5,7,7,4,3,X (Twitter),10
+U384,40,Male,6.5,7,7,4,3,X (Twitter),10
+U488,41,Male,6.5,7,8,4,3,X (Twitter),10
+U497,41,Male,6.5,7,8,4,3,X (Twitter),10
+U474,41,Male,6.5,7,8,4,3,X (Twitter),10
+U004,41,Male,6.5,7,8,4,3,X (Twitter),10
+U237,41,Male,6.6,7,8,4,3,X (Twitter),10
+U146,41,Male,6.6,7,8,4,3,X (Twitter),10
+U126,41,Male,6.6,7,8,4,3,X (Twitter),10
+U365,41,Male,6.6,7,8,4,3,X (Twitter),10
+U422,41,Male,6.6,7,8,4,3,X (Twitter),10
+U343,41,Male,6.6,7,8,4,3,X (Twitter),10
+U439,41,Male,6.6,7,8,4,3,X (Twitter),10
+U177,41,Male,6.6,7,8,4,3,X (Twitter),10
+U340,41,Male,6.6,7,8,4,3,X (Twitter),10
+U184,41,Male,6.6,7,8,4,3,X (Twitter),10
+U277,41,Male,6.7,7,8,5,3,X (Twitter),10
+U232,41,Male,6.7,7,8,5,3,X (Twitter),10
+U424,41,Male,6.7,7,8,5,3,X (Twitter),10
+U107,41,Male,6.7,7,8,5,3,X (Twitter),10
+U475,41,Male,6.7,7,8,5,3,X (Twitter),10
+U015,41,Male,6.7,7,8,5,3,X (Twitter),10
+U106,42,Male,6.7,7,8,5,3,X (Twitter),10
+U022,42,Male,6.8,7,8,5,3,X (Twitter),10
+U335,42,Male,6.8,7,8,5,3,X (Twitter),10
+U392,42,Male,6.8,7,8,5,3,X (Twitter),10
+U083,42,Male,6.8,7,8,5,3,X (Twitter),10
+U412,42,Male,6.8,7,8,5,3,X (Twitter),10
+U391,42,Male,6.8,7,8,5,4,X (Twitter),10
+U234,42,Male,6.8,7,8,5,4,X (Twitter),10
+U093,42,Male,6.8,7,8,5,4,X (Twitter),10
+U108,42,Male,6.8,7,8,5,4,X (Twitter),10
+U435,42,Male,6.8,7,8,5,4,X (Twitter),10
+U013,43,Male,6.8,7,8,5,4,X (Twitter),10
+U144,43,Male,6.9,7,8,5,4,X (Twitter),10
+U324,43,Male,6.9,7,8,5,4,X (Twitter),10
+U028,43,Male,6.9,8,8,5,4,X (Twitter),10
+U261,43,Male,6.9,8,8,5,4,X (Twitter),10
+U368,43,Male,6.9,8,8,5,4,X (Twitter),10
+U267,43,Male,6.9,8,8,5,4,X (Twitter),10
+U386,43,Male,6.9,8,8,5,4,X (Twitter),10
+U293,43,Male,6.9,8,8,5,4,X (Twitter),10
+U457,43,Male,6.9,8,8,5,4,X (Twitter),10
+U136,43,Male,6.9,8,8,5,4,X (Twitter),10
+U300,43,Male,7,8,8,5,4,X (Twitter),10
+U021,43,Male,7,8,8,5,4,X (Twitter),10
+U033,43,Male,7,8,8,5,4,X (Twitter),10
+U088,43,Male,7,8,8,5,4,X (Twitter),10
+U272,43,Male,7,8,8,5,4,X (Twitter),10
+U155,43,Male,7,8,8,5,4,X (Twitter),10
+U442,43,Male,7.1,8,8,5,4,X (Twitter),10
+U385,43,Male,7.1,8,8,5,4,X (Twitter),10
+U477,43,Male,7.1,8,8,5,4,X (Twitter),10
+U070,43,Male,7.1,8,8,5,4,X (Twitter),10
+U465,43,Male,7.1,8,8,5,4,X (Twitter),10
+U100,44,Male,7.2,8,8,5,4,X (Twitter),10
+U366,44,Male,7.2,8,8,5,4,X (Twitter),10
+U023,44,Male,7.2,8,8,5,4,X (Twitter),10
+U245,44,Male,7.2,8,8,5,4,X (Twitter),10
+U400,44,Male,7.2,8,8,5,4,X (Twitter),10
+U049,44,Male,7.2,8,8,5,4,X (Twitter),10
+U398,44,Male,7.2,8,8,5,4,X (Twitter),10
+U336,44,Male,7.2,8,8,5,4,X (Twitter),10
+U358,44,Male,7.2,8,8,5,4,X (Twitter),10
+U262,44,Male,7.3,8,8,5,4,X (Twitter),10
+U487,44,Male,7.3,8,8,5,4,X (Twitter),10
+U301,44,Male,7.3,8,8,5,4,X (Twitter),10
+U190,44,Male,7.3,8,8,5,4,X (Twitter),10
+U048,44,Male,7.3,8,8,5,4,X (Twitter),10
+U230,44,Male,7.3,8,8,5,4,X (Twitter),10
+U349,44,Male,7.3,8,8,5,4,YouTube,10
+U075,45,Male,7.4,8,8,5,4,YouTube,10
+U376,45,Male,7.4,8,8,5,4,YouTube,10
+U434,45,Male,7.4,8,8,5,4,YouTube,10
+U169,45,Male,7.4,8,8,5,4,YouTube,10
+U444,45,Male,7.4,8,8,5,4,YouTube,10
+U038,45,Male,7.4,8,8,5,4,YouTube,10
+U380,45,Male,7.4,8,8,5,4,YouTube,10
+U170,45,Male,7.4,8,8,5,4,YouTube,10
+U319,45,Male,7.4,8,8,5,4,YouTube,10
+U066,45,Male,7.5,8,8,5,4,YouTube,10
+U197,45,Male,7.5,8,8,5,4,YouTube,10
+U235,45,Male,7.5,8,8,5,4,YouTube,10
+U419,46,Male,7.5,8,8,5,4,YouTube,10
+U436,46,Male,7.5,8,8,5,4,YouTube,10
+U255,46,Male,7.5,8,8,5,4,YouTube,10
+U145,46,Male,7.5,8,8,5,4,YouTube,10
+U140,46,Male,7.5,8,8,5,4,YouTube,10
+U132,46,Male,7.5,8,8,5,4,YouTube,10
+U219,46,Male,7.5,8,8,5,4,YouTube,10
+U364,46,Male,7.5,8,8,5,4,YouTube,10
+U397,46,Male,7.6,8,9,5,4,YouTube,10
+U122,46,Male,7.6,8,9,5,4,YouTube,10
+U134,47,Male,7.7,8,9,5,4,YouTube,10
+U495,47,Male,7.7,8,9,6,4,YouTube,10
+U420,47,Male,7.7,8,9,6,4,YouTube,10
+U270,47,Male,7.7,8,9,6,4,YouTube,10
+U223,47,Male,7.7,8,9,6,4,YouTube,10
+U229,47,Male,7.7,8,9,6,4,YouTube,10
+U331,47,Male,7.7,8,9,6,4,YouTube,10
+U310,47,Male,7.7,8,9,6,4,YouTube,10
+U330,47,Male,7.7,8,9,6,4,YouTube,10
+U035,47,Male,7.7,8,9,6,4,YouTube,10
+U040,47,Male,7.8,9,9,6,5,YouTube,10
+U283,47,Male,7.8,9,9,6,5,YouTube,10
+U379,47,Male,7.8,9,9,6,5,YouTube,10
+U295,47,Male,7.8,9,9,6,5,YouTube,10
+U325,47,Male,7.9,9,9,6,5,YouTube,10
+U150,47,Male,7.9,9,9,6,5,YouTube,10
+U051,47,Male,7.9,9,9,6,5,YouTube,10
+U458,47,Male,7.9,9,9,6,5,YouTube,10
+U388,47,Male,8,9,9,6,5,YouTube,10
+U044,47,Male,8,9,9,6,5,YouTube,10
+U357,47,Male,8.1,9,9,6,5,YouTube,10
+U452,48,Male,8.1,9,9,6,5,YouTube,10
+U043,48,Male,8.1,9,9,6,5,YouTube,10
+U279,48,Male,8.2,9,9,6,5,YouTube,10
+U101,48,Male,8.2,9,9,6,5,YouTube,10
+U463,48,Male,8.3,9,9,6,5,YouTube,10
+U195,48,Male,8.3,9,9,6,5,YouTube,10
+U061,48,Male,8.3,9,9,6,5,YouTube,10
+U371,48,Male,8.4,9,9,6,5,YouTube,10
+U367,48,Other,8.4,9,9,6,5,YouTube,10
+U373,48,Other,8.4,9,9,6,5,YouTube,10
+U478,48,Other,8.4,9,9,6,5,YouTube,10
+U165,48,Other,8.5,9,9,6,5,YouTube,10
+U162,48,Other,8.6,9,9,6,5,YouTube,10
+U253,48,Other,8.7,9,9,6,5,YouTube,10
+U206,48,Other,8.7,9,9,6,5,YouTube,10
+U187,48,Other,8.8,9,9,6,5,YouTube,10
+U217,48,Other,8.8,9,9,7,5,YouTube,10
+U116,48,Other,8.8,9,10,7,5,YouTube,10
+U499,48,Other,9,9,10,7,5,YouTube,10
+U292,48,Other,9.1,9,10,7,5,YouTube,10
+U202,48,Other,9.1,9,10,7,5,YouTube,10
+U227,48,Other,9.3,9,10,7,5,YouTube,10
+U228,48,Other,9.4,9,10,7,5,YouTube,10
+U068,49,Other,9.5,9,10,7,5,YouTube,10
+U320,49,Other,9.7,9,10,7,5,YouTube,10
+U403,49,Other,9.7,10,10,7,6,YouTube,10
+U143,49,Other,9.7,10,10,7,6,YouTube,10
+U408,49,Other,9.8,10,10,7,6,YouTube,10
+U492,49,Other,10,10,10,7,6,YouTube,10
+U183,49,Other,10.8,10,10,7,7,YouTube,10
+U090,49,Other,10.8,10,10,9,7,YouTube,10
